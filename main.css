@@ -336,6 +336,179 @@ footer a:hover {
   line-height: 1.4;
 }
 
+/* =====================================================================
+   ARTICLE STYLES: paste this at the END of main.css (before the
+   "Phones" media queries is fine too, but the end is simplest).
+   Everything is scoped to main.article so other pages are unaffected.
+   ===================================================================== */
+
+/* ---------- Site nav (plain <nav class="site-nav"> as a green bar) ---------- */
+.site-nav {
+  background: var(--sage);
+  padding: 14px 48px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+}
+
+.site-nav a {
+  font-family: "Fira Sans", Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover {
+  color: var(--sage-light);
+  border-bottom-color: var(--sage-light);
+}
+
+.site-nav a[aria-current="page"] {
+  border-bottom-color: #fff;       /* shows which page you're on */
+}
+
+/* ---------- Article header: kicker, headline, dek, byline ---------- */
+main.article {
+  max-width: 720px;
+}
+
+.article-header {
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+main.article .kicker {
+  margin-bottom: 10px;
+}
+
+.article-headline {
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.005em;
+  color: var(--text);
+  margin: 0 0 16px;
+}
+
+.dek {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.45;
+  color: #444;
+  margin: 0 0 16px;
+}
+
+main.article .byline {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---------- Subheadlines (h2 = section, h3 = sub-section) ---------- */
+main.article h2 {
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--sage-dark);
+  margin: 56px 0 16px;
+  padding-top: 20px;
+  border-top: 3px solid var(--sage);   /* short rule above each section */
+}
+
+main.article h3 {
+  font-family: "Fira Sans", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin: 32px 0 8px;
+}
+
+/* ---------- Body text ---------- */
+main.article p {
+  font-size: 19px;
+  line-height: 1.75;
+  margin: 0 0 1.2em;
+}
+
+/* ---------- Links: obvious, thick underline, clear hover and focus ---------- */
+main.article p a {
+  color: var(--sage-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(95, 116, 88, 0.45);
+  transition: background-color 0.15s, text-decoration-color 0.15s;
+}
+
+main.article p a:hover {
+  background: var(--sage-light);
+  text-decoration-color: var(--sage-dark);
+}
+
+main.article p a:visited {
+  color: #5a4a6b;                  /* muted purple so readers see what they've clicked */
+}
+
+main.article a:focus-visible,
+.site-nav a:focus-visible {
+  outline: 3px solid #1a73e8;      /* keyboard focus ring */
+  outline-offset: 3px;
+}
+
+/* ---------- Embeds ---------- */
+.story-embed {
+  width: 100%;
+  height: 90vh;
+  max-width: 680px;
+  border: 0;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+main.article iframe,
+main.article [id^="datawrapper-vis"] {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  .site-nav {
+    padding: 12px 24px;
+  }
+  .site-nav a {
+    font-size: 17px;
+  }
+  .article-headline {
+    font-size: 34px;
+  }
+  .dek {
+    font-size: 19px;
+  }
+  main.article h2 {
+    font-size: 25px;
+    margin-top: 44px;
+  }
+  main.article p {
+    font-size: 18px;
+  }
+}
+
 /* ---------- Phones ---------- */
 @media (max-width: 700px) {
   .lead-photo {
