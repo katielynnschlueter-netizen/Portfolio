@@ -6,40 +6,62 @@
 <title>Beat the Pay Gap</title>
 
 <style>
-:root{--bg:#faf7f4;--fg:#1f2430;--mute:#69707f;--card:#fff;--line:#e4ded7;--men:#3f72b8;--women:#e0559a;--gold:#c58a00;--good:#1f8a5b;--bad:#c2362f}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161c;--fg:#eeeae4;--mute:#a0a6b4;--card:#1d2029;--line:#323644;--men:#6b9be0;--women:#f07db6;--gold:#e8b53a;--good:#4cc790;--bad:#f0746d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#14161c;--fg:#eeeae4;--mute:#a0a6b4;--card:#1d2029;--line:#323644;--men:#6b9be0;--women:#f07db6;--gold:#e8b53a;--good:#4cc790;--bad:#f0746d;color-scheme:dark}
+/* Same fonts as the rest of the site: Bodoni Moda (headlines), Source Serif 4 (body), Helvetica (labels) */
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Fira+Sans:wght@300;400&family=Source+Serif+4:wght@400;600&display=swap");
+
+/* ---------- Colors: these match main.css. Change them here to restyle the whole story ---------- */
+:root{
+  --bg:#faf8f5;      /* same page background as the site */
+  --fg:#222;
+  --mute:#777;
+  --card:#fff;
+  --line:#ddd;
+  --men:#3f72b8;     /* blue = the median man */
+  --women:#d63f8c;   /* pink = you */
+  --accent:#5f7458;  /* the site's sage green, used for buttons, labels and highlights */
+  --gold:#a87a1c;
+  --good:#2e7d4f;
+  --bad:#b3402f;
+  --sage-dark:#46583f;
+  --sage-light:#e3e9df;
+  --sans:Helvetica,Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --display:"Bodoni Moda",Georgia,serif;
+}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+body{background:var(--bg);color:var(--fg);font:18px/1.7 var(--serif);margin:0;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
 .wrap{max-width:640px;margin:0 auto}
-h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
-h1{font-size:clamp(2rem,7vw,3rem)} h2{font-size:1.6rem}
-.kick{font:600 .75rem/1 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--women)}
+h1,h2{font-family:var(--display);font-weight:500;line-height:1.15;margin:0 0 .5em;letter-spacing:.005em}
+h1{font-size:clamp(2rem,7vw,2.8rem);font-weight:400} h2{font-size:1.75rem}
+.kick{font:700 12px/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
 .sticky{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 0 4px}
 .sticky svg{display:block;width:100%;max-height:34vh;margin:0 auto}
-.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.78rem;color:var(--mute);justify-content:center}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font:12.5px/1.4 var(--sans);color:var(--mute);justify-content:center}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 section.st{min-height:40vh;padding:44px 0 24px;display:flex;flex-direction:column;justify-content:center}
 section.st[hidden]{display:none}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+section.st p{margin:0 0 1em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
 .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
-.opt{font:inherit;text-align:left;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-width:0}
-.opt:hover:not(:disabled){border-color:var(--women)}
-.opt b{display:block;font-size:1.02rem}.opt small{color:var(--mute);display:block;margin-top:2px;line-height:1.35}
-.opt.sel{border-color:var(--women);background:color-mix(in srgb,var(--women) 12%,var(--card))}
+.opt{font:inherit;font-size:16px;line-height:1.45;text-align:left;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:6px;padding:12px 14px;cursor:pointer;min-width:0}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt b{display:block;font-family:var(--display);font-size:1.15rem;font-weight:500}
+.opt small{color:var(--mute);display:block;margin-top:2px;line-height:1.4;font:13px/1.4 var(--sans)}
+.opt.sel{border-color:var(--accent);background:var(--sage-light)}
 .opt:disabled{cursor:default;opacity:.55}.opt.sel:disabled{opacity:1}
-.big{font:700 1.5rem Georgia,serif}
+.big{font:500 1.5rem var(--display)}
 .men{color:var(--men)}.wom{color:var(--women)}.bad{color:var(--bad)}.good{color:var(--good)}
-.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-size:.8rem;color:var(--mute)}
-table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:10px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 10px;font:12px var(--sans);color:var(--mute)}
+table{width:100%;border-collapse:collapse;font:13.5px/1.4 var(--sans);margin-top:10px}
 th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
-th{color:var(--mute);font-weight:600;font-size:.72rem}
-tr.me td{font-weight:700;background:color-mix(in srgb,var(--women) 10%,transparent)}
-.btn{font:600 1rem system-ui;background:var(--women);color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer}
+th{color:var(--mute);font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+tr.me td{font-weight:700;background:var(--sage-light)}
+.btn{font:700 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;background:var(--accent);color:#fff;border:0;border-radius:4px;padding:12px 20px;cursor:pointer}
+.btn:hover{background:var(--sage-dark)}
 .btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
-.hint{color:var(--mute);font-size:.85rem}
-footer{padding:30px 0 60px;color:var(--mute);font-size:.8rem}footer li{margin:.3em 0}
+.hint{color:var(--mute);font:13.5px/1.5 var(--sans)}
+footer{padding:30px 0 60px;color:var(--mute);font:13px/1.55 var(--sans)}footer li{margin:.3em 0}
 #bar-m,#bar-w{transition:y .6s ease,height .6s ease}
 .fig{transition:transform .6s ease}
 </style>
@@ -53,17 +75,17 @@ footer{padding:30px 0 60px;color:var(--mute);font-size:.8rem}footer li{margin:.3
 </header>
 <div class="sticky" id="chart">
  <svg viewBox="0 0 400 250" role="img" aria-label="Bar chart of lifetime earnings so far: you versus the median man" id="svg">
-  <g id="grid" style="font:9px system-ui;fill:var(--mute)"></g>
+  <g id="grid" style="font:9px Helvetica,Arial,sans-serif;fill:var(--mute)"></g>
   <rect id="bar-m" x="105" width="72" fill="var(--men)" rx="3" y="225" height="0"/>
   <rect id="bar-w" x="235" width="72" fill="var(--women)" rx="3" y="225" height="0"/>
   <line id="med" x1="62" x2="390" stroke="var(--gold)" stroke-width="1.5" stroke-dasharray="5 4" y1="225" y2="225" style="transition:all .6s ease"/>
-  <text id="medl" x="388" text-anchor="end" font-size="8.5" fill="var(--gold)" style="font-family:system-ui;transition:all .6s ease">median man, any major</text>
+  <text id="medl" x="388" text-anchor="end" font-size="8.5" fill="var(--gold)" style="font-family:Helvetica,Arial,sans-serif;transition:all .6s ease">median man, any major</text>
   <g class="fig" id="fm" style="transform:translate(141px,185px)"><g stroke="var(--men)" stroke-width="3" stroke-linecap="round" fill="none"><circle cx="0" cy="6" r="6" fill="var(--men)"/><path d="M0 12V30M-9 19H9M0 30L-7 42M0 30L7 42"/></g></g>
   <g class="fig" id="fw" style="transform:translate(271px,185px)"><g stroke="var(--women)" stroke-width="3" stroke-linecap="round" fill="none"><circle cx="0" cy="6" r="6" fill="var(--women)"/><path d="M0 12V22M-9 19H9M-4 42V34M4 42V34"/><path d="M0 14L-9 34H9Z" fill="var(--women)"/></g></g>
-  <g id="bub" style="transition:transform .6s ease;transform:translate(271px,20px)"><rect id="bubr" x="-62" y="0" width="124" height="26" rx="8" fill="var(--card)" stroke="var(--women)" stroke-width="1.5"/><path d="M-5 26L0 33L5 26" fill="var(--card)" stroke="var(--women)" stroke-width="1.5"/><rect x="-6" y="24" width="12" height="3" fill="var(--card)"/><text id="bubt" text-anchor="middle" y="17" font-size="10.5" font-weight="700" fill="var(--fg)" style="font-family:system-ui">Let's go!</text></g>
-  <text id="age" x="8" y="14" font-size="11" font-weight="700" fill="var(--fg)" style="font-family:system-ui">Age 22</text>
-  <text id="tm" x="141" y="241" text-anchor="middle" font-size="10" font-weight="700" fill="var(--men)" style="font-family:system-ui">$0</text>
-  <text id="tw" x="271" y="241" text-anchor="middle" font-size="10" font-weight="700" fill="var(--women)" style="font-family:system-ui">$0</text>
+  <g id="bub" style="transition:transform .6s ease;transform:translate(271px,20px)"><rect id="bubr" x="-62" y="0" width="124" height="26" rx="8" fill="var(--card)" stroke="var(--women)" stroke-width="1.5"/><path d="M-5 26L0 33L5 26" fill="var(--card)" stroke="var(--women)" stroke-width="1.5"/><rect x="-6" y="24" width="12" height="3" fill="var(--card)"/><text id="bubt" text-anchor="middle" y="17" font-size="10.5" font-weight="700" fill="var(--fg)" style="font-family:Helvetica,Arial,sans-serif">Let's go!</text></g>
+  <text id="age" x="8" y="14" font-size="11" font-weight="700" fill="var(--fg)" style="font-family:Helvetica,Arial,sans-serif">Age 22</text>
+  <text id="tm" x="141" y="241" text-anchor="middle" font-size="10" font-weight="700" fill="var(--men)" style="font-family:Helvetica,Arial,sans-serif">$0</text>
+  <text id="tw" x="271" y="241" text-anchor="middle" font-size="10" font-weight="700" fill="var(--women)" style="font-family:Helvetica,Arial,sans-serif">$0</text>
  </svg>
  <div class="legend"><span><i style="background:var(--men)"></i><span id="lm">Median man, same major</span></span><span><i style="background:var(--women)"></i>You</span><span><i style="background:var(--gold)"></i>Median man, any major</span></div>
 </div>
@@ -137,13 +159,13 @@ const story=document.getElementById('story');
 const F=()=>M.find(x=>x.id===S.major);
 const W=()=>S.masters===2&&S.newf?M.find(x=>x.id===S.newf):F();
 const topMr=Math.max(...M.map(x=>x.mr));
-const mrTag=f=>f.mr===topMr?' <span class="pill" style="color:var(--women);border-color:var(--women)">most popular</span>':'';
+const mrTag=f=>f.mr===topMr?' <span class="pill" style="color:var(--accent);border-color:var(--accent)">most popular</span>':'';
 const inTen=p=>Math.round(p/10);
 const trend=(b,d)=>d<b-3?'shrinks':d>b+3?'grows':'holds steady';
 const stages=[
 {age:()=>22,html:()=>`<div class="kick">Choice 1</div><h2>Choose your major</h2><p>Same degree level, six very different paychecks, and in all six the median woman trails the median man. <b>Which door do you open?</b></p><div class="opts">${M.map(f=>`<button class="opt" data-k="major" data-v="${f.id}"><b>${f.n}</b><small>She earns ${Math.round(f.w/f.m*100)}¢ per $1 he earns</small><small>Women earned ${f.b}% of degrees${f.id==='nursing'?' (health professions)':''}</small></button>`).join('')}</div><p class="hint" style="margin-top:12px">Source: U.S. Census Bureau ACS 2022 (earnings by field and sex); NCES Digest of Education Statistics (women's share of degrees, latest year available per field).</p>`,choice:'major'},
 {age:()=>27,html:()=>{const f=F(),a=cum('w',27),b=cum('m',27);return`<div class="kick">Ages 22–27</div><h2>Your first five years</h2><p>${f.s} You're a ${f.j[0]}, and about ${inTen(f.b)} in every 10 graduates with your degree were women. Entry-level pay is modest for everyone, but the gap is there from the first paycheck. After five years you've earned <b class="wom">${$(a)}</b>. The median man in your field has earned <b class="men">${$(b)}</b>, ${$(b-a)} more, and that's before any life decisions.</p>`}},
-{age:()=>S.masters?29:27,html:()=>`<div class="kick">Choice 2 · Age 27</div><h2>Go back for a master's?</h2><p>A master's means two years at part-time pay, then a raise of about 13%. Women earned <b>${F().mm}%</b> of master's degrees in ${F().n.toLowerCase()}. You could also use the degree to switch fields entirely.</p><div class="card" style="padding:12px 14px"><div class="hint" style="margin-bottom:4px">Master's degrees awarded per 100 bachelor's degrees, by field</div>${[...M].sort((a,b)=>b.mr-a.mr).map(f=>`<div style="display:flex;justify-content:space-between;gap:8px;${f.id===S.major?'font-weight:700;color:var(--women)':''}"><span>${f.n}${mrTag(f)}</span><span>${f.mr}</span></div>`).join('')}</div><div class="opts"><button class="opt" data-k="masters" data-v="1"><b>Master's in my field</b><small>2 years at 40% pay, +13% after</small></button><button class="opt" data-k="masters" data-v="2"><b>Master's in a new field</b><small>Choose the new field next</small></button><button class="opt" data-k="masters" data-v="0"><b>No, keep working</b><small>Stay on the career track</small></button></div><p class="hint" style="margin-top:12px">Source: BLS, median weekly earnings by educational attainment (the 13% raise is an assumption); NCES Digest of Education Statistics (master's and bachelor's degrees awarded, and women's share). Education tops 100 because many teachers earn a master's after they start working; this is a rough proxy, not a share of graduates.</p>`,choice:'masters'},
+{age:()=>S.masters?29:27,html:()=>`<div class="kick">Choice 2 · Age 27</div><h2>Go back for a master's?</h2><p>A master's means two years at part-time pay, then a raise of about 13%. Women earned <b>${F().mm}%</b> of master's degrees in ${F().n.toLowerCase()}. You could also use the degree to switch fields entirely.</p><div class="card" style="padding:12px 14px;font:14px/1.5 var(--sans)"><div class="hint" style="margin-bottom:4px">Master's degrees awarded per 100 bachelor's degrees, by field</div>${[...M].sort((a,b)=>b.mr-a.mr).map(f=>`<div style="display:flex;justify-content:space-between;gap:8px;${f.id===S.major?'font-weight:700;color:var(--accent)':''}"><span>${f.n}${mrTag(f)}</span><span>${f.mr}</span></div>`).join('')}</div><div class="opts"><button class="opt" data-k="masters" data-v="1"><b>Master's in my field</b><small>2 years at 40% pay, +13% after</small></button><button class="opt" data-k="masters" data-v="2"><b>Master's in a new field</b><small>Choose the new field next</small></button><button class="opt" data-k="masters" data-v="0"><b>No, keep working</b><small>Stay on the career track</small></button></div><p class="hint" style="margin-top:12px">Source: BLS, median weekly earnings by educational attainment (the 13% raise is an assumption); NCES Digest of Education Statistics (master's and bachelor's degrees awarded, and women's share). Education tops 100 because many teachers earn a master's after they start working; this is a rough proxy, not a share of graduates.</p>`,choice:'masters'},
 {age:()=>29,skip:()=>S.masters!==2,html:()=>`<div class="kick">Choice 2, continued · Age 27</div><h2>Which new field?</h2><p>Pick the field for your master's. Compare pay and how many women are already in the pipeline.</p><div class="opts">${M.filter(x=>x.id!==S.major).map(f=>`<button class="opt" data-k="newf" data-v="${f.id}"><b>${f.n}</b><small>She earns ${Math.round(f.w/f.m*100)}¢ per $1 he earns</small><small>Women earned ${f.mm}% of master's degrees</small><small>${f.mr} master's per 100 bachelor's${mrTag(f)}</small></button>`).join('')}</div><p class="hint" style="margin-top:12px">Source: Census Bureau ACS 2022; NCES Digest of Education Statistics.</p>`,choice:'newf'},
 {age:()=>30,html:()=>`<div class="kick">Choice 3 · Age 30</div><h2>Have children?</h2><p>This is the biggest personal fork in the story. <b>It's your choice.</b></p><div class="opts"><button class="opt" data-k="kids" data-v="1"><b>Yes, start a family</b></button><button class="opt" data-k="kids" data-v="0"><b>No children</b></button></div><p class="hint" style="margin-top:12px">Source: Kleven et al., NBER research on parenthood and earnings.</p>`,choice:'kids'},
 {age:()=>50,html:()=>{const f=W(),w=cum('w',50),m=cum('m',50);return`<div class="kick">Ages 30–50</div><h2>The long middle</h2><p>${S.masters===2?`Your new field meant starting over: 15% less than new peers until age 34. `:''}You're promoted to ${f.j[1]}. ${S.kids?f.kid+' is born, and your schedule at '+f.co+' bends around daycare. ':f.mid+' '}${S.kids?'Here is what the decision cost: research on child penalties finds that mothers\' earnings fall about a third relative to fathers\', while fathers\' barely move. In this story that means 33% less for five years and 20% less after that. ':'Your career keeps climbing with no break. '}By 50 you've earned <b class="wom">${sh(w)}</b>; the median man in your field has earned <b class="men">${sh(m)}</b>. The gap is now <b class="${m>w?'bad':'good'}">${sh(Math.abs(m-w))}</b>.</p>`}},
@@ -155,9 +177,9 @@ const stages=[
  const rows=M.map(f=>{const w=cum('w',67,S,f),mm=cum('m',67,S,f);return`<tr class="${f.id===S.major?'me':''}"><td>${f.n}</td><td>${sh(w)}</td><td>${sh(mm)}</td><td class="${mm>w?'bad':'good'}">${sh(mm-w)}</td><td>${w>=md?'✓':'—'}</td></tr>`}).join('');
  return`<div class="kick">Age 67 · Retirement</div><p class="hint" style="margin:0 0 8px">${W().co} throws you a retirement party${S.kids?', and '+W().kid+' gives the toast':''}. Then the accountants run the numbers.</p><h2>${beatSame?'You beat the gap.':beatMed?'You beat the median man, but not the man in your field.':'The gap won.'}</h2>
  <div class="card"><p style="margin:0 0 6px">Lifetime earnings, ages 22–67</p>
- <div class="big wom">${$(r)} <span class="hint" style="font:400 .85rem system-ui">you</span></div>
- <div class="big men">${$(m)} <span class="hint" style="font:400 .85rem system-ui">median man, ${W().n.toLowerCase()}</span></div>
- <div class="big" style="color:var(--gold)">${$(md)} <span class="hint" style="font:400 .85rem system-ui">median man, any major</span></div>
+ <div class="big wom">${$(r)} <span class="hint" style="font:400 13.5px Helvetica,Arial,sans-serif">you</span></div>
+ <div class="big men">${$(m)} <span class="hint" style="font:400 13.5px Helvetica,Arial,sans-serif">median man, ${W().n.toLowerCase()}</span></div>
+ <div class="big" style="color:var(--gold)">${$(md)} <span class="hint" style="font:400 13.5px Helvetica,Arial,sans-serif">median man, any major</span></div>
  <p style="margin:10px 0 0">${g>0?`You finish <b class="bad">${$(g)}</b> behind the man in your field, which is about <b>${yrs.toFixed(1)} extra years of work</b> at your peak pay to catch up.`:`You finish <b class="good">${$(-g)}</b> ahead.`} ${beatMed?`You did out-earn the median man across all majors by ${$(r-md)}.`:`You also finish ${$(md-r)} behind the median man across all majors.`}</p></div>
  <p>${S.kids?`Raising children cost about <b>${$(cum('w',67,{...S,kids:0})-r)}</b> of lifetime earnings in this model, with no matching hit for the median man. `:''}${S.masters?`The master's added about <b>${$(r-cum('w',67,{...S,masters:0}))}</b> net. `:''}${S.masters===2&&S.newf?`Switching into ${W().n.toLowerCase()} changed lifetime earnings by <b>${$(r-cum('w',67,{...S,masters:1}))}</b> compared with a master's in your own field. `:''}Even in the best case, <b>the gap exists in every major</b>. No choice she makes closes it, because the gap sits on top of her choices.</p>
  <p class="hint">Every major with your choices (master's: ${S.masters===2?'new field':S.masters?'same field':'no'}, children: ${S.kids?'yes':'no'}):</p>
