@@ -508,6 +508,35 @@ main.article [id^="datawrapper-vis"] {
     font-size: 18px;
   }
 }
+/* Green bar marks where the interactive ends and the article begins */
+.article-header {
+  margin: 56px 0 32px;
+  padding-top: 32px;
+  border-top: 8px solid var(--sage);
+}
+
+.article-headline {
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.12;
+  color: var(--text);
+  margin: 0 0 16px;
+}
+
+.dek {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.45;
+  color: #444;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .article-headline { font-size: 34px; }
+  .dek { font-size: 19px; }
+}
 
 /* ---------- Phones ---------- */
 @media (max-width: 700px) {
