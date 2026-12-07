@@ -567,7 +567,12 @@ main.article [id^="datawrapper-vis"] {
   width: 100% !important;
   min-width: 0 !important;
 }
-
+.section-header {
+  font-size: 1.6rem;     /* a bit larger than body text */
+  font-weight: 700;      /* bold */
+  line-height: 1.3;
+  margin: 2.5rem 0 1rem; /* space above, less below */
+}
 /* ---------- Phones ---------- */
 @media (max-width: 700px) {
   .lead-photo {
