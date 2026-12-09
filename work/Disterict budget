@@ -1,1 +1,88 @@
-d
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Project | Katherine Schlueter</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="masthead">
+      <a class="site-name" href="../index.html">Katherine Schlueter</a>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-md sage-navbar" data-bs-theme="dark" aria-label="Main">
+    <div class="container-fluid justify-content-center">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+        <ul class="navbar-nav gap-md-5">
+          <li class="nav-item"><a class="nav-link" href="../about/index.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../work/index.html">Published Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="../final/index.html">Final Project</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="article-header">
+      <h1 class="article-headline">District Seeks $183 million in Budget Referendum</h1>
+      <p>By: Katherine Schlueter</p>
+      <p class="dek"></p>
+    </header>
+
+    <p>In the March 19 primary, District 87 will request $183 million in tax dollars from Glenbard Township residents for facility upgrades. Combined with $129 million from the district’s operating budget, it amounts to $312 million over the next decade.</p>
+
+    <p>The district hopes to construct more secure entrances, upgrade classroom and science labs, create common spaces, relocate student support services, add multi-use spaces, improve fine arts facilities, and expand cafeterias, and relieve congestion. These improvements would be implemented at all four Glenbard high schools, each over a half-century old. </p>
+<p>The district hopes to construct more secure entrances, upgrade classroom and science labs, create common spaces, relocate student support services, add multi-use spaces, improve fine arts facilities, and expand cafeterias, and relieve congestion. These improvements would be implemented at all four Glenbard high schools, each over a half-century old. <p> 
+<p>District funding estimates would allocate $54 million or around 30 percent of the referendum funds to West, $42 million to East, $47 million to North, and $30 million to South. <p>
+<p>The Assistant Superintendent for Finance and Operations, Dr. Seth Chapman, attributes the discrepancies to each building’s age and the construction cost differences associated with more historic structures.  He assures that “all the dollar amounts that are allocated to the building are there to get to the same level of standard so there’s equity for the opportunities and resources available to our students.”<p>
+  </main>
+
+  <footer>
+    <nav class="contact-links" aria-label="Contact">
+
+      <!-- Email: mail icon -->
+      <a href="mailto:katherinesreport@gmail.com" aria-label="Email">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <path d="M3 7l9 6 9-6"></path>
+        </svg>
+      </a>
+
+      <!-- Instagram: @ symbol -->
+      <a href="https://www.instagram.com/katherines.report/" aria-label="Instagram">
+        <span class="at-symbol">@</span>
+      </a>
+
+      <!-- Phone: phone icon (replace the number) -->
+      <a href="tel:+15555555555" aria-label="Phone">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </a>
+
+      <!-- LinkedIn: profile icon -->
+      <a href="https://www.linkedin.com/in/katherine-schlueter/" aria-label="LinkedIn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </a>
+    </nav>
+    <p>Website created by Katherine Schlueter</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
