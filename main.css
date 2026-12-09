@@ -597,6 +597,31 @@ main.article [id^="datawrapper-vis"] {
     display: block;   /* the "swipe" note only shows on phones */
   }
 }
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem 2rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+.work-card { display: block; text-align: center; text-decoration: none; color: inherit; }
+.work-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;   /* crops every thumbnail to the same size */
+  display: block;
+  margin-bottom: 1rem;
+  transition: opacity .2s;
+}
+.work-card:hover img { opacity: .85; }
+.work-card h2 { font-size: 1.35rem; font-weight: 300; margin: 0 0 .5rem; }
+.work-card .tag { display: block; color: #999; font-size: .9rem; }
+.work-card .year { display: block; margin-top: 1rem; font-size: .8rem; font-weight: 700; color: #888; }
+
+@media (max-width: 900px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .work-grid { grid-template-columns: 1fr; } }
+
 /* ---------- Phones ---------- */
 @media (max-width: 700px) {
   .lead-photo {
