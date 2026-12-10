@@ -1,1 +1,174 @@
-a
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Project | Katherine Schlueter</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="masthead">
+      <a class="site-name" href="../index.html">Katherine Schlueter</a>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-md sage-navbar" data-bs-theme="dark" aria-label="Main">
+    <div class="container-fluid justify-content-center">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+        <ul class="navbar-nav gap-md-5">
+          <li class="nav-item"><a class="nav-link" href="../about/index.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../work/index.html">Published Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="../final/index.html">Final Project</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="article-header">
+      <h1 class="article-headline">Women Earn More Degrees. Why Don't They Earn More Money?</h1>
+      <p>By: Katherine Schlueter</p>
+      <p class="dek"></p>
+      <img src="gender-pay-gap-design.jpeg" alt="Design by Katherine Schlueter">
+      <p>Design by Katherine Schlueter using Adobe</p>
+    </header>
+
+    <p>In 2021, women earned around 58% of bachelor’s degrees in the U.S, according to <a href="https://nces.ed.gov/programs/digest/d22/tables/dt22_318.30.asp">the National Center for Education Statistics</a>. In fact, women have been the majority of those awarded a bachelor's degree since <a href="https://nces.ed.gov/programs/digest/d17/tables/dt17_318.10.asp?current=yes">1982.</a> The gender pay gap has narrowed by 4% in the past 20 years, with women making 85 percent of what men earned in 2024 according to <a href="https://www.pewresearch.org/short-reads/2025/03/04/gender-pay-gap-in-us-has-narrowed-slightly-over-2-decades/">the Pew Research Center</a>.</p>
+
+    <p>People with undergraduate degrees earn <a href="https://www.aplu.org/our-work/publicuvalues/employment-earnings/">86 percent more</a> than those with a high school diploma. So why are women still only earning 85 cents on the dollar despite earning more college degrees for decades now?</p>
+
+    <h2 class="section-header">Men are more likely to choose high earning majors</h2>
+
+    <p>The highest earning industries in STEM fields are still overwhelmingly male-dominated and though women are receiving more degrees, what they are majoring in especially in undergrad remains in line with occupational gender separation.</p>
+
+    <p>In <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_322.40.asp">2021 and 2022</a>, the top 3 bachelor’s women received were in health professions and related programs, business, and psychology. The top 3 fields for male undergrads were business, engineering, and computer science.</p>
+
+    <p>Engineering, mathematics, computer science among highest earning majors 4 years post-grad according to a 2026 <a href="https://www.theheagroup.com/blog/earnings-test-data">U.S. Department of Education report</a> of nearly 3,000 institutions. Nursing ranked at the bottom along with various fine arts, theology, psychology, and education.</p>
+
+    <h2 class="section-header">The gender pay gap widens as an industry’s wages increase. </h2>
+
+    <p>Women are paid less in every sector, even when they hold bachelor’s degrees within the same field of study.</p>
+
+    <div style="min-height:373px" id="datawrapper-vis-tERMv"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/tERMv/embed.js" charset="utf-8" data-target="#datawrapper-vis-tERMv"></script><noscript><img src="https://datawrapper.dwcdn.net/tERMv/full.png" alt="Gender Pay Gap Compared by Field (Range Plot)" /></noscript></div>
+
+   <p><p>
+    
+    <p>The gap is smallest in Social Work (+11%, about $5,700) and largest in Engineering (+36%, about $27,100). Computer Science pays both groups the most of the fields charted, but men still out-earn women there by 26%, about $23,500.</p>
+
+    <p>How much earning potential a field has, is directly correlated to the pay gap between men and women and the female presence in an industry.</p>
+
+    <p>Each extra $10,000 a field’s median pay increases, the gender pay gap increases roughly $1,781.</p>
+
+    <iframe title="Total median earnings by field compared with gender pay gap(dollars)" aria-label="Scatter Plot" id="datawrapper-chart-vbOho" src="https://datawrapper.dwcdn.net/vbOho/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="532" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
+    <h2 class="section-header"> What fields of study women dominate </h2>
+
+    <p>Women are overrepresented degree holders in lower earning sectors such as education while men earn the majority of degrees in higher earning STEM fields such as engineering and computer science.</p>
+
+    <div style="min-height:431px" id="datawrapper-vis-gpuXi"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/gpuXi/embed.js" charset="utf-8" data-target="#datawrapper-vis-gpuXi"></script><noscript><img src="https://datawrapper.dwcdn.net/gpuXi/full.png" alt="Percent of Bachelor's degrees earned by women in select fields (1964-2022) (Line chart)" /></noscript></div>
+
+   <p><p>
+    <p>Women make up more than 80% of education graduates and earn about 80 cents for every dollar their male peers earn. In engineering, where women earn fewer than a quarter of degrees, women earn about 74 cents on the dollar, a $27,140 gap.</p>
+
+    <p>Fields with more women pay relatively more equally, but are also amoung the lowest paying. The pay gap shows up in every field, no matter who dominates it.</p>
+
+    <h2 class="section-header">Case Study: Computer Science and the masculinization of computing</h2>
+
+    <p>Computer science did not exist 100 years ago and gendered ideas around who should be working in computing has evolved along with the profession.</p>
+
+    <p>Throughout the history of computing, women have been crucial pioneers at every stage. The first credited programmer in the 1800s was Ada Lovelace, women worked as “computers” in codebreaking during WWII, and one of the first general-purpose digital computers, was programmed by a team of six women.</p>
+
+    <p>Bachelor’s degrees in computer science earned by women peaked in 1984 at 37% and have not risen back to similar levels since. In 2022, less than 23% of bachelor’s in computer science were awarded to women.</p>
+
+    <p>During the 1970s and early 1980s, computer science emerged as a rapidly growing discipline, and women made significant inroads into the field. As computers became more integrated into corporate America, especially in the 80s, programming was seen as an extension of secretarial work.</p>
+
+    <p><a href="https://cepis.org/from-pioneers-to-underrepresented-group/">The Council of European Professional Informatics Societies</a> explains that computing “was often seen as meticulous and detail-oriented – qualities that many believed suited women well.”</p>
+
+    <div style="min-height:421px" id="datawrapper-vis-pFiB2"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/pFiB2/embed.js" charset="utf-8" data-target="#datawrapper-vis-pFiB2"></script><noscript><img src="https://datawrapper.dwcdn.net/pFiB2/full.png" alt="Bachelor's degrees in Computer Science earned (1964-2022) (Line chart)" /></noscript></div><p> 
+    
+    <p><p> 
+    
+    <p>Through the 1980s, personal computers became common in homes, and computing grew more mainstream and more lucrative, and consequently: even more male dominated.</p>
+
+    <p>Those trends continued through the 1990s and 2000s, including the Silicon Valley boom.</p>
+
+    <p>By 2008, women earned only 17.6% of computer science bachelor's degrees, the lowest share in more than 30 years.</p>
+
+    <p>Women's share has since recovered somewhat, but it remains well below its 1984 peak, and it has not kept pace with the field's overall growth over the past decade.</p>
+
+    <h2 class="section-header">Women tend to earn more graduate degrees in STEM fields than undergrad</h2>
+
+    <div class="chart-grid" role="group" aria-label="Share of degrees earned by women over time, four fields compared">
+
+      <figure class="chart-cell">
+        <div style="min-height:220px" id="datawrapper-vis-JLQJG"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/JLQJG/embed.js" charset="utf-8" data-target="#datawrapper-vis-JLQJG"></script><noscript><img src="https://datawrapper.dwcdn.net/JLQJG/full.png" alt="Percent of degrees in Engineering earned by women per year (Line chart)" /></noscript></div>
+      </figure>
+
+      <figure class="chart-cell">
+        <div style="min-height:220px" id="datawrapper-vis-xoNJP"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/xoNJP/embed.js" charset="utf-8" data-target="#datawrapper-vis-xoNJP"></script><noscript><img src="https://datawrapper.dwcdn.net/xoNJP/full.png" alt="Percent of degrees in Computer Science earned by women per year (Line chart)" /></noscript></div>
+      </figure>
+
+      <figure class="chart-cell">
+        <div style="min-height:220px" id="datawrapper-vis-iT0tf"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/iT0tf/embed.js" charset="utf-8" data-target="#datawrapper-vis-iT0tf"></script><noscript><img src="https://datawrapper.dwcdn.net/iT0tf/full.png" alt="Percent of degrees in Psychology earned by women per year (Line chart)" /></noscript></div>
+      </figure>
+
+      <figure class="chart-cell">
+        <div style="min-height:220px" id="datawrapper-vis-nmGom"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/nmGom/embed.js" charset="utf-8" data-target="#datawrapper-vis-nmGom"></script><noscript><img src="https://datawrapper.dwcdn.net/nmGom/full.png" alt="Percent degrees in Education earned by women per year (Line chart)" /></noscript></div>
+      </figure>
+
+    </div>
+
+    <p>Since 1970, the share of women who have earned doctoral degrees (including professional degrees like M.D. and law) has risen.</p>
+
+    <p>Even within female majority fields of study, men often earn comparatively more advanced degrees. While women have earned on average 77% of the bachelor’s degrees in education from 1965-2022, they earned 53% of the doctoral degrees according to the NCES.</p>
+
+    <p>In recent years, women are more likely to hold an advanced degree in engineering and computer science than a bachelor’s. This could suggest career switches in graduate school.</p>
+  </main>
+
+  <footer>
+    <nav class="contact-links" aria-label="Contact">
+
+      <!-- Email: mail icon -->
+      <a href="mailto:katherinesreport@gmail.com" aria-label="Email">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <path d="M3 7l9 6 9-6"></path>
+        </svg>
+      </a>
+
+      <!-- Instagram: @ symbol -->
+      <a href="https://www.instagram.com/katherines.report/" aria-label="Instagram">
+        <span class="at-symbol">@</span>
+      </a>
+
+      <!-- Phone: phone icon (replace the number) -->
+      <a href="tel:+15555555555" aria-label="Phone">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </a>
+
+      <!-- LinkedIn: profile icon -->
+      <a href="https://www.linkedin.com/in/katherine-schlueter/" aria-label="LinkedIn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </a>
+    </nav>
+    <p>Website created by Katherine Schlueter</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
