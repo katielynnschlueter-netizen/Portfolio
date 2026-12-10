@@ -10,6 +10,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
 </head>
+  <script>
+(function () {
+  var f = document.querySelector('.story-embed');
+  function fit() {
+    var top = f.getBoundingClientRect().top + window.scrollY;
+    f.style.height = Math.max(480, window.innerHeight - top) + 'px';
+  }
+  fit();
+  addEventListener('resize', fit);
+  addEventListener('load', fit);
+})();
+
+window.addEventListener('message', function (e) {
+  if (e.origin === location.origin && e.data && e.data.type === 'scrollToArticle') {
+    document.getElementById('article-start').scrollIntoView({ behavior: 'smooth' });
+  }
+});
+</script>
 <body>
 
   <header>
