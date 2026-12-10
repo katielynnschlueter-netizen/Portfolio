@@ -1,1 +1,126 @@
-Abc
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>District Seeks $183 million in Budget Referendum | Katherine Schlueter</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="masthead">
+      <a class="site-name" href="../../index.html">Katherine Schlueter</a>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-md sage-navbar" data-bs-theme="dark" aria-label="Main">
+    <div class="container-fluid justify-content-center">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+        <ul class="navbar-nav gap-md-5">
+          <li class="nav-item"><a class="nav-link" href="../../about/index.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../work/index.html">Published Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../final/index.html">Final Project</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="article-header">
+      <h1 class="article-headline">Securing the Castle: A Look into Security at West</h1>
+      <p>By: Ethan Parab and Katherine Schlueter</p>
+        <p>Published January 19, 2023</p>
+      <p class="dek">Co-produced a multimedia documentary on Glenbard West's layered school safety infrastructure, conducting the majority of on-camera interviews with administrators, security personnel, law enforcement, and students, and contributing to research and production; recognized with the IJEA Best Multimedia Storytelling Award in 2023.</p>
+    </header>
+
+   <figure class="article-lead">
+  <img src="work/IMG_1953.JPG"
+       alt="Illustration of YES 87 and NO 87 signs boxing"
+       style="max-width:100%;height:auto;">
+  <figcaption>Image by Heide Brazier</figcaption>
+</figure>
+    <p>Image by Heide Brazier</p>
+    <p>In the March 19 primary, District 87 will request $183 million in tax dollars from Glenbard Township residents for facility upgrades. Combined with $129 million from the district’s operating budget, it amounts to $312 million over the next decade.</p>
+
+    <p>The district hopes to construct more secure entrances, upgrade classroom and science labs, create common spaces, relocate student support services, add multi-use spaces, improve fine arts facilities, and expand cafeterias, and relieve congestion. These improvements would be implemented at all four Glenbard high schools, each over a half-century old.</p>
+
+    <p><a href="https://www.glenbard87.org/need-for-additional-funding/">District funding estimates</a> would allocate $54 million or around 30 percent of the referendum funds to West, $42 million to East, $47 million to North, and $30 million to South. <p>
+      
+    </p>The Assistant Superintendent for Finance and Operations, Dr. Seth Chapman, attributes the discrepancies to each building’s age and the construction cost differences associated with more historic structures.  He assures that “all the dollar amounts that are allocated to the building are there to get to the same level of standard so there’s equity for the opportunities and resources available to our students.”</p>
+
+    <p>The district’s concerns at Glenbard West include the outdated cafeteria, an undersized secure main entrance, an uninviting steep back entrance, underutilized outdoor learning spaces, and a lack of collaborative academic spaces, among others listed in a <a href="https://drive.google.com/file/d/1aIlkO7LgkhbRUipr1zE3cGsVE34I1frI/view"> community forum display. </a>. <p>
+      
+    </p> Assistant Principal of Operations for Glenbard West, Stacy Scumaci, identified the top facility needs at West as an ‘addition to alleviate overcrowding, safety and security updates, additional common spaces, a secondary performance space, and updating lab space and classrooms to accommodate best practices in education.'</p>
+
+    <p>A three-story addition is planned at West to include a learning commons, classrooms, centralized Student Services offices, an elevator, and a new spacious Black Box theater. Security vestibules would also be constructed at Door 1, Biester Gym, and two into the new addition. The final design will be finalized after District and community stakeholder input. Project architect and partner at WOLD Architects and Engineers, Dan Krista, described that the addition would blend the old and new so it “feels like it’s always been there.”</p>
+
+    <p>In terms of exterior, at Glenbard South and North, the district plans to “introduce daylight” due to a “severe lack of windows.” At East, there are plans to replace the exterior window system. Additions are also planned at Glenbard North and East, with a minor expansion of South’s entrance. </p>
+
+    <p>Critics cite cost concerns and oppose a raise in taxes, but Dr. Chapman, emphasizes the impact of schools on property values. He notes that “one thing that’s true for all of our taxpayers is that quality schools help property values.” He adds that “particularly our residents who don’t have kids in the schools, they become disconnected with what’s going on in our schools and the value of it,” and how good schools build strong communities. </p>
+
+    <p>Property tax rates in Illinois are the second highest in the nation and DuPage county pays the second highest <a href="https://taxfoundation.org/data/all/state/property-taxes-by-state-county-2023/"> median property tax rate</a> in the state. <a href="https://ssccust1.spreadsheethosting.com/1/9f/af715a373a551d/Glenbard%2087%20183mm%202024%20Referendum%20Tax%20Calculators%20112823/Glenbard%2087%20183mm%202024%20Referendum%20Tax%20Calculators%20112823.htm">lThis tax estimate calculator </a> provided by District 87, can help to get a rough idea of how much this referendum will cost your household if approved. This estimates that the owner of a 300,000 dollar home at fair market value would pay an estimated annual tax payment increase of around $178.28 in 2025. </p>
+
+    <p>DuPage county’s average home values are the highest in the state at 60 percent above the state average. When compared with peer districts of similar size, District 87 has lower operating expenses per student and tax rates(0.22 percent of assessed property value) than what would be expected based on the municipality’s overall assessed property value.</p>
+
+    <p>To justify this multimillion dollar request, the district points to their history of fiscal responsibility. The district’s tax rate has fallen by 36 cents since 2015 and they promise that their tax rate will remain below what it was a decade ago, if the referendum passes. Dr. Chapman asserts that “we don’t waste money, […] we spend money effectively so we can produce the best opportunities, the best resources, the best results for the students and our community.”</p>
+
+    <p>The last 10-year plan, between 2013 and 2023, was defined by the mantra ‘warm, safe, and dry.’ Dr. Chapman explains that the focus was infrastructure with some capital improvements. He points out that “all those things are necessary to maintain a building, but virtually none of them are going to help students and the educational environment.” </p>
+
+    <p>In 2014, voters approved a referendum of $35 million with no tax increase to payroll the last 10-year plan. In addition to $119 million from the district’s operating budget, $157 million dollars was spent between 2014 and 2024. When adjusted for inflation, the current proposed referendum is a near 300 percent increase from the last proposal. </p>
+
+    <p>Dr. Chapman partially explains this price tag by highlighting how “the inflation costs of construction far exceed the inflation of general goods and services. So, every year we’ve waited, we’ve lost ground.” </p>
+
+    <p>“At the end of the day the community’s voice is what speaks and that’s what the democratic process is all about. If they don’t support [the referendum], then we need to find out why and we need to adjust. That may mean lower [the number], it may not,” admits Dr. Chapman. </p>
+
+    <p>If the referendum does not ultimately pass, even in the general election in November, he says that “we’re really going to be in a position where we’re back to the same kind of ‘warm, safe, dry’ mentality.”</p>
+
+    <p>This referendum requires a simple majority to pass. Since 1971, all previous five funding ballot questions from the school district have been approved by Glenbard Township residents. On March 19, voters will determine if this tradition will continue.</p>
+
+    <p><a href="https://gwhsnews.org/9100/showcase/district-seeks-183-million-in-budget-referendum/">Live article linked at The Glen Bard on https://gwhsnews.org/.</a></p>
+  </main>
+  <footer>
+    <nav class="contact-links" aria-label="Contact">
+
+      <!-- Email: mail icon -->
+      <a href="mailto:katherinesreport@gmail.com" aria-label="Email">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <path d="M3 7l9 6 9-6"></path>
+        </svg>
+      </a>
+
+      <!-- Instagram: @ symbol -->
+      <a href="https://www.instagram.com/katherines.report/" aria-label="Instagram">
+        <span class="at-symbol">@</span>
+      </a>
+
+      <!-- Phone: phone icon (replace the number) -->
+      <a href="tel:+15555555555" aria-label="Phone">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </a>
+
+      <!-- LinkedIn: profile icon -->
+      <a href="https://www.linkedin.com/in/katherine-schlueter/" aria-label="LinkedIn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </a>
+    </nav>
+    <p>Website created by Katherine Schlueter</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
