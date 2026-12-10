@@ -106,34 +106,7 @@
 
     <p>Women's share has since recovered somewhat, but it remains well below its 1984 peak, and it has not kept pace with the field's overall growth over the past decade.</p>
 
-    <h2 class="section-header">Women tend to earn more graduate degrees in STEM fields than undergrad</h2>
-
-    <div class="chart-grid" role="group" aria-label="Share of degrees earned by women over time, four fields compared">
-
-      <figure class="chart-cell">
-        <div style="min-height:220px" id="datawrapper-vis-JLQJG"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/JLQJG/embed.js" charset="utf-8" data-target="#datawrapper-vis-JLQJG"></script><noscript><img src="https://datawrapper.dwcdn.net/JLQJG/full.png" alt="Percent of degrees in Engineering earned by women per year (Line chart)" /></noscript></div>
-      </figure>
-
-      <figure class="chart-cell">
-        <div style="min-height:220px" id="datawrapper-vis-xoNJP"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/xoNJP/embed.js" charset="utf-8" data-target="#datawrapper-vis-xoNJP"></script><noscript><img src="https://datawrapper.dwcdn.net/xoNJP/full.png" alt="Percent of degrees in Computer Science earned by women per year (Line chart)" /></noscript></div>
-      </figure>
-
-      <figure class="chart-cell">
-        <div style="min-height:220px" id="datawrapper-vis-iT0tf"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/iT0tf/embed.js" charset="utf-8" data-target="#datawrapper-vis-iT0tf"></script><noscript><img src="https://datawrapper.dwcdn.net/iT0tf/full.png" alt="Percent of degrees in Psychology earned by women per year (Line chart)" /></noscript></div>
-      </figure>
-
-      <figure class="chart-cell">
-        <div style="min-height:220px" id="datawrapper-vis-nmGom"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/nmGom/embed.js" charset="utf-8" data-target="#datawrapper-vis-nmGom"></script><noscript><img src="https://datawrapper.dwcdn.net/nmGom/full.png" alt="Percent degrees in Education earned by women per year (Line chart)" /></noscript></div>
-      </figure>
-
-    </div>
-
-    <p>Since 1970, the share of women who have earned doctoral degrees (including professional degrees like M.D. and law) has risen.</p>
-
-    <p>Even within female majority fields of study, men often earn comparatively more advanced degrees. While women have earned on average 77% of the bachelor’s degrees in education from 1965-2022, they earned 53% of the doctoral degrees according to the NCES.</p>
-
-    <p>In recent years, women are more likely to hold an advanced degree in engineering and computer science than a bachelor’s. This could suggest career switches in graduate school.</p>
-  </main>
+ </main>
 
   <footer>
     <nav class="contact-links" aria-label="Contact">
