@@ -35,58 +35,119 @@
     </div>
   </nav>
 
+  <!--
+    HOW THIS PAGE IS BUILT
+    1. HERO (top): one lead story + a stack of 2 or 3 secondary stories.
+       Put your newest / strongest work here.
+    2. TOPIC SECTIONS (below): one <section class="topic"> per topic.
+       Each story appears once on the page: in the hero OR in a section.
+
+    TO ADD A STORY, copy this block into a topic section's story-grid
+    (or into the hero stack), then change the words, dates and file paths:
+
+      <a class="story" href="folder-name/index.html">
+        <img class="story-img" src="folder-name/photo.jpg" alt="Describe the photo" loading="lazy">
+        <div class="story-text">
+          <h3 class="story-title">Headline here</h3>
+          <p class="story-dek">One-sentence summary here.</p>
+          <p class="story-meta"><time datetime="2026-05">May 2026</time><span>News</span></p>
+        </div>
+      </a>
+
+    Hero stories also get a topic label above the headline:
+          <p class="story-kicker">Education</p>
+
+    A full empty topic section is at the bottom of the page, commented out.
+  -->
+
   <main class="wide work-page">
 
     <div class="section-head">
       <h1>Published Work</h1>
     </div>
 
-    <!-- LEAD STORY: the newest / most important piece goes first -->
-    <a class="story story-lead" href="../final/index.html">
-      <img class="story-img" src="../final/gender-pay-gap-design.jpeg"
-           alt="Illustration of a woman standing on gold coins under a tall stack of graduation caps, beside a man on a taller stack of dollar bills"
-           fetchpriority="high">
-      <div class="story-text">
-        <p class="story-meta"><span class="story-tag">News</span><span class="story-year">2026</span></p>
-        <h2 class="story-title">Women Earn More Degrees. Why Don’t They Earn More Money?</h2>
-        <!-- Optional one-sentence summary, shown under the headline:
-        <p class="story-dek">Write your summary here.</p> -->
+    <!-- ===================== HERO ===================== -->
+    <div class="hero">
+
+      <!-- LEAD STORY -->
+      <a class="story story-lead" href="../final/index.html">
+        <img class="story-img" src="../final/gender-pay-gap-design.jpeg"
+             alt="Illustration of a woman standing on gold coins under a tall stack of graduation caps, beside a man on a taller stack of dollar bills"
+             fetchpriority="high">
+        <div class="story-text">
+          <p class="story-kicker">Economy</p>
+          <h2 class="story-title">Women Earn More Degrees. Why Don’t They Earn More Money?</h2>
+          <!-- ADD YOUR ONE-SENTENCE SUMMARY, then remove the comment marks:
+          <p class="story-dek">Your summary here.</p>
+          -->
+          <!-- Add the month, e.g. <time datetime="2026-03">March 2026</time> -->
+          <p class="story-meta"><time datetime="2026">2026</time><span>News</span></p>
+        </div>
+      </a>
+
+      <!-- SECONDARY STACK -->
+      <div class="hero-stack">
+
+        <a class="story" href="campus%20safety/index.html">
+          <img class="story-img" src="campus%20safety/IMG_0181.jpeg"
+               alt="Keys, a beaded keychain and a pepper spray canister on a gingham cloth" loading="lazy">
+          <div class="story-text">
+            <p class="story-kicker">Campus Safety</p>
+            <h3 class="story-title">Headphones, Clip-on Stuffed Bears, and Pepper Spray</h3>
+            <!-- ADD YOUR ONE-SENTENCE SUMMARY, then remove the comment marks:
+            <p class="story-dek">Your summary here.</p>
+            -->
+            <!-- Add the month, e.g. <time datetime="2026-03">March 2026</time> -->
+            <p class="story-meta"><time datetime="2026">2026</time><span>Opinion</span></p>
+          </div>
+        </a>
+
+        <a class="story" href="ipads/index.html">
+          <img class="story-img" src="ipads/phone%20jails.jpg"
+               alt="Freshman Dayanni Goiz putting her cell phone in pocket before English class." loading="lazy">
+          <div class="story-text">
+            <p class="story-kicker">Education</p>
+            <h3 class="story-title">West Cracks Down on Phones and Locks Down iPads</h3>
+            <p class="story-dek">Are the ‘phone jails’ a helpful learning tool or an unfair sentence?</p>
+            <p class="story-meta"><time datetime="2024-10">October 2024</time><span>News</span></p>
+          </div>
+        </a>
+
       </div>
-    </a>
-
-    <!-- THE REST: to add a story, copy one <a class="story"> block below -->
-    <div class="story-grid">
-
-      <a class="story" href="campus%20safety/index.html">
-        <img class="story-img" src="campus%20safety/IMG_0181.jpeg"
-             alt="Keys, a beaded keychain and a pepper spray canister on a gingham cloth" loading="lazy">
-        <div class="story-text">
-          <p class="story-meta"><span class="story-tag">Opinion</span><span class="story-year">2026</span></p>
-          <h2 class="story-title">Headphones, Clip-on Stuffed Bears, and Pepper Spray</h2>
-        </div>
-      </a>
-
-      <a class="story" href="district-referendum/index.html">
-        <img class="story-img" src="district-referendum/IMG_1953.JPG"
-             alt="Illustration of YES 87 and NO 87 signs boxing" loading="lazy">
-        <div class="story-text">
-          <p class="story-meta"><span class="story-tag">News</span><span class="story-year">2024</span></p>
-          <h2 class="story-title">District Seeks $183 million in Budget Referendum</h2>
-          <p class="story-dek">District 87 will ask Glenbard Township voters in the March 19 primary to fund upgrades at all four high schools.</p>
-        </div>
-      </a>
-
-      <a class="story" href="ipads/index.html">
-        <img class="story-img" src="ipads/phone%20jails.jpg"
-             alt="Freshman Dayanni Goiz putting her cell phone in pocket before English class." loading="lazy">
-        <div class="story-text">
-          <p class="story-meta"><span class="story-tag">News</span><span class="story-year">2024</span></p>
-          <h2 class="story-title">West Cracks Down on Phones and Locks Down iPads</h2>
-          <p class="story-dek">Are the ‘phone jails’ a helpful learning tool or an unfair sentence?</p>
-        </div>
-      </a>
-
     </div>
+
+    <!-- ===================== TOPIC SECTIONS ===================== -->
+
+    <section class="topic" aria-labelledby="topic-education">
+      <h2 class="topic-head" id="topic-education">Education</h2>
+      <div class="topic-grid">
+
+        <a class="story" href="district-referendum/index.html">
+          <img class="story-img" src="district-referendum/IMG_1953.JPG"
+               alt="Illustration of YES 87 and NO 87 signs boxing" loading="lazy">
+          <div class="story-text">
+            <h3 class="story-title">District Seeks $183 million in Budget Referendum</h3>
+            <p class="story-dek">District 87 will ask Glenbard Township voters in the March 19 primary to fund upgrades at all four high schools.</p>
+            <p class="story-meta"><time datetime="2024-03">March 2024</time><span>News</span></p>
+          </div>
+        </a>
+
+        <!-- More Education stories go here -->
+
+      </div>
+    </section>
+
+    <!-- EMPTY TOPIC SECTION: copy this, remove the comment marks, change the topic name and ids
+    <section class="topic" aria-labelledby="topic-your-topic">
+      <h2 class="topic-head" id="topic-your-topic">Your Topic</h2>
+      <div class="topic-grid">
+
+        (paste story blocks here)
+
+      </div>
+    </section>
+    -->
+
   </main>
 
   <footer>
