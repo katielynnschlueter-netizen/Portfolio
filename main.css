@@ -623,14 +623,21 @@ main.article [id^="datawrapper-vis"] {
 @media (max-width: 600px) { .work-grid { grid-template-columns: 1fr; } }
 
 /* =====================================================================
-   work.css: "Published Work" page, classic news layout.
+   work.css: "Published Work" page, BBC-style news layout.
    Link it AFTER main.css. Everything is scoped to .work-page, so no
    other page on the site is affected.
 
-   Phone (default): big lead story, then a list of rows
-                    (text on the left, small photo on the right).
-   Desktop (760px+): lead story split photo / headline, then a row of
-                    columns divided by thin vertical rules.
+   Page structure
+     .hero        top of the page: one lead story + a short stack of
+                  secondary stories
+     .topic       a section by topic (Education, Economy, ...) with a
+                  heading and a grid of stories
+
+   Phone (default):  lead photo + headline, then plain rows
+                     (text left, small photo right).
+   Tablet (760px+):  lead photo beside its headline, secondary stories
+                     in two columns, topic sections in three columns.
+   Desktop (1024px+): BBC three-zone top: headline | big photo | stack.
    ===================================================================== */
 
 html {
@@ -643,7 +650,7 @@ main.work-page {
   padding: 0 20px;
 }
 
-/* ---------- Section heading: thick rule on top, hairline below ---------- */
+/* ---------- Page heading: thick rule on top, hairline below ---------- */
 .work-page .section-head {
   border-top: 5px solid var(--sage);
   border-bottom: 1px solid var(--text);
@@ -661,7 +668,18 @@ main.work-page {
   color: var(--text);
 }
 
-/* ---------- A story (phone layout: text left, thumbnail right) ---------- */
+/* =====================================================================
+   A STORY (phone layout: text on the left, small photo on the right)
+   Nothing in a story looks like a link: no underline, no link color.
+   ===================================================================== */
+.work-page .story,
+.work-page .story:visited,
+.work-page .story:hover,
+.work-page .story:active {
+  color: inherit;
+  text-decoration: none;
+}
+
 .work-page .story {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 104px;
@@ -670,13 +688,7 @@ main.work-page {
   align-items: start;
   padding: 18px 0;
   border-top: 1px solid var(--line);
-  color: inherit;
-  text-decoration: none;
-  -webkit-tap-highlight-color: rgba(95, 116, 88, 0.15);
-}
-
-.work-page .story:hover {
-  color: inherit;
+  -webkit-tap-highlight-color: rgba(95, 116, 88, 0.12);
 }
 
 .work-page .story-img {
@@ -684,7 +696,7 @@ main.work-page {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;        /* crops every thumbnail to the same shape */
+  object-fit: cover;        /* crops every photo to the same shape */
 }
 
 .work-page .story-text {
@@ -692,8 +704,8 @@ main.work-page {
   min-width: 0;
 }
 
-/* Small label line: NEWS · 2026 */
-.work-page .story-meta {
+/* Topic label above a headline (only used on stories in the top block) */
+.work-page .story-kicker {
   margin: 0 0 6px;
   font-family: Helvetica, Arial, sans-serif;
   font-size: 11px;
@@ -701,19 +713,7 @@ main.work-page {
   line-height: 1.2;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-}
-
-.work-page .story-tag {
   color: var(--sage);
-}
-
-.work-page .story-year {
-  color: var(--muted);
-}
-
-.work-page .story-year::before {
-  content: "\00b7";
-  margin: 0 0.5em;
 }
 
 .work-page .story-title {
@@ -726,19 +726,47 @@ main.work-page {
   color: var(--text);
 }
 
+/* Secondary headline: one-sentence summary */
 .work-page .story-dek {
   margin: 8px 0 0;
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: 0.9375rem;
+  line-height: 1.45;
   color: #444;
 }
 
-/* One-line summaries are hidden in the phone list to keep it compact */
+/* In rows and cards, long summaries stop after 4 lines so every story stays tidy */
 .work-page .story:not(.story-lead) .story-dek {
-  display: none;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
 }
 
-/* ---------- Lead story (phone: photo on top, big headline below) ---------- */
+/* Date | story type, like the BBC's "3 days ago | Future" */
+.work-page .story-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 10px 0 0;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+.work-page .story-meta > * + *::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 11px;
+  margin: 0 10px;
+  background: #bbb;
+  vertical-align: -1px;
+}
+
+/* =====================================================================
+   HERO (top of page)
+   ===================================================================== */
 .work-page .story-lead {
   grid-template-columns: minmax(0, 1fr);
   grid-template-areas:
@@ -759,21 +787,40 @@ main.work-page {
 }
 
 .work-page .story-lead .story-dek {
-  font-size: 1.125rem;
+  font-size: 1.0625rem;
+  line-height: 1.5;
 }
 
-/* ---------- Hover and keyboard focus ---------- */
+/* =====================================================================
+   TOPIC SECTIONS
+   ===================================================================== */
+.work-page .topic {
+  margin-top: 36px;
+}
+
+.work-page .topic-head {
+  margin: 0 0 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--text);
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: var(--text);
+}
+
+.work-page .topic-grid .story:first-child {
+  border-top: 0;
+}
+
+/* ---------- Hover and keyboard focus (no link styling, just the photo) ---------- */
 @media (hover: hover) {
   .work-page .story-img {
     transition: opacity 0.2s;
   }
   .work-page .story:hover .story-img {
     opacity: 0.88;
-  }
-  .work-page .story:hover .story-title {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 4px;
   }
 }
 
@@ -782,7 +829,9 @@ main.work-page {
   outline-offset: 4px;
 }
 
-/* ---------- Tablet and desktop ---------- */
+/* =====================================================================
+   TABLET (760px and up)
+   ===================================================================== */
 @media (min-width: 760px) {
   main.work-page {
     margin-top: 48px;
@@ -793,50 +842,69 @@ main.work-page {
     margin-bottom: 32px;
   }
 
-  /* Lead story: photo left, headline right */
+  /* Lead: photo left, text right */
   .work-page .story-lead {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
     grid-template-areas: "thumb text";
-    column-gap: 40px;
+    column-gap: 36px;
     align-items: center;
-    padding-bottom: 40px;
+    padding-bottom: 32px;
   }
 
   .work-page .story-lead .story-title {
-    font-size: clamp(2rem, 3.4vw, 2.75rem);
+    font-size: clamp(2rem, 3.6vw, 2.5rem);
   }
 
-  .work-page .story-lead .story-meta {
-    margin-bottom: 10px;
+  /* Secondary stories: two columns under the lead */
+  .work-page .hero-stack {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 56px;
+    border-top: 1px solid var(--text);
   }
 
-  /* Remaining stories: columns with thin vertical rules between them */
-  .work-page .story-grid {
+  .work-page .hero-stack .story {
+    position: relative;
+    padding: 24px 0 0;
+    border-top: 0;
+  }
+
+  .work-page .hero-stack .story:nth-child(2n)::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    bottom: 0;
+    left: -28px;
+    width: 1px;
+    background: var(--line);
+  }
+
+  /* Topic sections: three columns with thin vertical rules */
+  .work-page .topic {
+    margin-top: 48px;
+  }
+
+  .work-page .topic-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 56px;
     row-gap: 40px;
-    border-top: 1px solid var(--text);
-    padding-top: 32px;
+    padding-top: 24px;
   }
 
-  .work-page .story-grid .story {
+  .work-page .topic-grid .story {
     position: relative;
-    align-content: start;
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "thumb"
       "text";
     row-gap: 14px;
+    align-content: start;
     padding: 0;
     border-top: 0;
   }
 
-  .work-page .story-grid .story .story-img {
-    aspect-ratio: 4 / 3;
-  }
-
-  .work-page .story-grid .story:not(:nth-child(3n + 1))::before {
+  .work-page .topic-grid .story:not(:nth-child(3n + 1))::before {
     content: "";
     position: absolute;
     top: 0;
@@ -846,16 +914,74 @@ main.work-page {
     background: var(--line);
   }
 
-  .work-page .story-grid .story-title {
+  .work-page .topic-grid .story-title {
     font-size: 1.375rem;
   }
 
-  .work-page .story:not(.story-lead) .story-dek {
-    display: block;
+  .work-page .topic-grid .story-dek {
+    -webkit-line-clamp: 4;
     font-size: 0.95rem;
   }
 }
 
+/* =====================================================================
+   DESKTOP (1024px and up): BBC three-zone top
+   headline + summary | big photo | stack of secondary stories
+   ===================================================================== */
+@media (min-width: 1024px) {
+  .work-page .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 2.8fr) minmax(0, 1fr);
+    column-gap: 32px;
+    align-items: start;
+  }
+
+  .work-page .story-lead {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+    grid-template-areas: "text thumb";
+    column-gap: 28px;
+    align-items: start;
+    padding-bottom: 0;
+  }
+
+  .work-page .story-lead .story-img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .work-page .story-lead .story-title {
+    font-size: clamp(1.75rem, 2.6vw, 2.5rem);
+  }
+
+  /* Stack: text only, divided by hairlines, with a rule on its left */
+  .work-page .hero-stack {
+    display: block;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+    padding-left: 32px;
+  }
+
+  .work-page .hero-stack .story {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "text";
+    padding: 20px 0;
+  }
+
+  .work-page .hero-stack .story:first-child {
+    padding-top: 0;
+  }
+
+  .work-page .hero-stack .story + .story {
+    border-top: 1px solid var(--line);
+  }
+
+  .work-page .hero-stack .story::before {
+    display: none;
+  }
+
+  .work-page .hero-stack .story-img {
+    display: none;
+  }
+}
 /* ---------- Phones ---------- */
 @media (max-width: 700px) {
   .lead-photo {
