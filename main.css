@@ -623,20 +623,18 @@ main.article [id^="datawrapper-vis"] {
 @media (max-width: 600px) { .work-grid { grid-template-columns: 1fr; } }
 
 /* =====================================================================
-   work.css: "Published Work" page, BBC-style news layout.
-   Link it AFTER main.css. Everything is scoped to .work-page, so no
-   other page on the site is affected.
+   PUBLISHED WORK PAGE: BBC-style news layout
+   Everything is scoped to .work-page, so no other page is affected.
 
    Page structure
-     .hero        top of the page: one lead story + a short stack of
-                  secondary stories
-     .topic       a section by topic (Education, Economy, ...) with a
-                  heading and a grid of stories
+     .hero     top of the page: one lead story + a stack of 2-3 more
+     .topic    one section per story type (Data Stories, Opinion,
+               News, Profiles) with a heading and a grid of stories
 
-   Phone (default):  lead photo + headline, then plain rows
-                     (text left, small photo right).
-   Tablet (760px+):  lead photo beside its headline, secondary stories
-                     in two columns, topic sections in three columns.
+   Phone (default):   lead photo + headline, then rows
+                      (text left, photo right, about 40% of the row).
+   Tablet (760px+):   lead photo beside its headline, stack in 2 columns,
+                      sections in 3 columns (1 or 2 stories fill the width).
    Desktop (1024px+): BBC three-zone top: headline | big photo | stack.
    ===================================================================== */
 
@@ -669,7 +667,7 @@ main.work-page {
 }
 
 /* =====================================================================
-   A STORY (phone layout: text on the left, small photo on the right)
+   A STORY (phone layout: text on the left, photo on the right)
    Nothing in a story looks like a link: no underline, no link color.
    ===================================================================== */
 .work-page .story,
@@ -682,7 +680,7 @@ main.work-page {
 
 .work-page .story {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 104px;
+  grid-template-columns: minmax(0, 1fr) var(--thumb, 40%);   /* photo = 40% of the row */
   grid-template-areas: "text thumb";
   column-gap: 16px;
   align-items: start;
@@ -704,16 +702,33 @@ main.work-page {
   min-width: 0;
 }
 
-/* Topic label above a headline (only used on stories in the top block) */
-.work-page .story-kicker {
-  margin: 0 0 6px;
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--sage);
+/* Date line above the headline, in your body serif.
+   Top block:  Opinion | 2026      Sections:  March 2024 */
+.work-page .story-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0 0 8px;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #444;
+}
+
+.work-page .story-type {
+  font-weight: 600;
+  color: var(--sage-dark);
+}
+
+.work-page .story-meta > * + *::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 14px;
+  margin: 0 10px;
+  background: #999;
+  vertical-align: -2px;
 }
 
 .work-page .story-title {
@@ -742,28 +757,6 @@ main.work-page {
   overflow: hidden;
 }
 
-/* Date | story type, like the BBC's "3 days ago | Future" */
-.work-page .story-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  margin: 10px 0 0;
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 12px;
-  line-height: 1.2;
-  color: var(--muted);
-}
-
-.work-page .story-meta > * + *::before {
-  content: "";
-  display: inline-block;
-  width: 1px;
-  height: 11px;
-  margin: 0 10px;
-  background: #bbb;
-  vertical-align: -1px;
-}
-
 /* =====================================================================
    HERO (top of page)
    ===================================================================== */
@@ -781,6 +774,11 @@ main.work-page {
   aspect-ratio: 3 / 2;
 }
 
+.work-page .story-lead .story-meta {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
 .work-page .story-lead .story-title {
   font-size: clamp(1.75rem, 7.2vw, 2.25rem);
   line-height: 1.12;
@@ -792,7 +790,7 @@ main.work-page {
 }
 
 /* =====================================================================
-   TOPIC SECTIONS
+   SECTIONS (Data Stories, Opinion, News, Profiles)
    ===================================================================== */
 .work-page .topic {
   margin-top: 36px;
@@ -812,6 +810,15 @@ main.work-page {
 
 .work-page .topic-grid .story:first-child {
   border-top: 0;
+}
+
+/* Placeholder shown in a section that has no stories yet */
+.work-page .topic-empty {
+  margin: 0;
+  padding: 18px 0 4px;
+  font-size: 1rem;
+  font-style: italic;
+  color: #666;
 }
 
 /* ---------- Hover and keyboard focus (no link styling, just the photo) ---------- */
@@ -864,6 +871,7 @@ main.work-page {
   }
 
   .work-page .hero-stack .story {
+    --thumb: 36%;
     position: relative;
     padding: 24px 0 0;
     border-top: 0;
@@ -879,14 +887,15 @@ main.work-page {
     background: var(--line);
   }
 
-  /* Topic sections: three columns with thin vertical rules */
+  /* Sections: 6-column grid. 3+ stories = three per row,
+     2 stories = two wide cards, 1 story = one full-width card. */
   .work-page .topic {
     margin-top: 48px;
   }
 
   .work-page .topic-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     column-gap: 56px;
     row-gap: 40px;
     padding-top: 24px;
@@ -894,6 +903,7 @@ main.work-page {
 
   .work-page .topic-grid .story {
     position: relative;
+    grid-column: span 2;
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "thumb"
@@ -902,6 +912,10 @@ main.work-page {
     align-content: start;
     padding: 0;
     border-top: 0;
+  }
+
+  .work-page .topic-grid .story .story-img {
+    aspect-ratio: 5 / 4;        /* taller photos fill the card */
   }
 
   .work-page .topic-grid .story:not(:nth-child(3n + 1))::before {
@@ -919,8 +933,40 @@ main.work-page {
   }
 
   .work-page .topic-grid .story-dek {
-    -webkit-line-clamp: 4;
-    font-size: 0.95rem;
+    font-size: 1rem;
+  }
+
+  /* Exactly 2 stories: each takes half the width */
+  .work-page .topic-grid .story:first-child:nth-last-child(2),
+  .work-page .topic-grid .story:nth-child(2):last-child {
+    grid-column: span 3;
+  }
+
+  .work-page .topic-grid .story:first-child:nth-last-child(2) .story-img,
+  .work-page .topic-grid .story:nth-child(2):last-child .story-img {
+    aspect-ratio: 3 / 2;
+  }
+
+  /* Exactly 1 story: a full-width card, photo left and text right */
+  .work-page .topic-grid .story:only-child {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-template-areas: "thumb text";
+    column-gap: 40px;
+    align-items: center;
+  }
+
+  .work-page .topic-grid .story:only-child .story-img {
+    aspect-ratio: 3 / 2;
+  }
+
+  .work-page .topic-grid .story:only-child .story-title {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+  }
+
+  .work-page .topic-grid .story:only-child .story-dek {
+    display: block;
+    font-size: 1.0625rem;
   }
 }
 
